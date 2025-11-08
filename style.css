@@ -1,0 +1,60 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: rgba(0, 0, 0, 0.87);
+  color: white;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+
+nav {
+  position: fixed;
+  width: 100%;
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 2rem;
+  font-size: 1.3rem;
+}
+
+nav div {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  background-color: rgba(73, 73, 73, 0.623);
+  padding: 1rem 2rem;
+  border-radius: 30px;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  min-height: 100vh;
+  padding: 0 4rem;
+}
+
+.container h2 {
+  font-size: 36px;
+}
+
+.jabatan {
+  margin: .75rem 0;
+  font-size: 24px;
+
+}
